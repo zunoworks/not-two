@@ -3,7 +3,7 @@
 not-two / fact-check prompt classifier hook.
 
 UserPromptSubmit hook で起動。ユーザープロンプトを分類して、Claude に適切な
-振る舞いを注入する。GateGuard / CORREX と同じ UserPromptSubmit フックの上に乗る。
+振る舞いを注入する。他の UserPromptSubmit hook と並走可能。
 
 分類:
   A. 客観比較(技術・性能等、答えがある分野)
