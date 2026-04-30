@@ -12,14 +12,14 @@ not-two スキルを Claude Code に組み込む手順。
 
 ```bash
 mkdir -p ~/.claude/skills/not-two
-cp SKILL.md ~/.claude/skills/not-two/SKILL.md
+cp plugins/not-two/skills/not-two/SKILL.md ~/.claude/skills/not-two/SKILL.md
 ```
 
 ## ステップ2: hook script を配置
 
 ```bash
 mkdir -p ~/.claude/scripts
-cp hooks/not_two_detector.py ~/.claude/scripts/not_two_detector.py
+cp plugins/not-two/hooks/not_two_detector.py ~/.claude/scripts/not_two_detector.py
 ```
 
 ## ステップ3: settings.json に hook を登録

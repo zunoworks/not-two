@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "not-two",
+  "description": "Marketplace for the not-two skill — name the 不二 (non-duality) supporting two opposing concepts.",
+  "owner": {
+    "name": "zunoworks"
+  },
+  "plugins": [
+    {
+      "name": "not-two",
+      "source": "./plugins/not-two",
+      "description": "Claude Code skill that names the 不二 (non-duality) underlying two opposing concepts. Buddhist non-dual / Laozi taiji / Bohr complementarity lineage — opposite of Hegelian dialectic. Auto-fires on contradictions via UserPromptSubmit hook.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Hirokazu Seto"
+      },
+      "homepage": "https://github.com/zunoworks/not-two",
+      "repository": "https://github.com/zunoworks/not-two",
+      "license": "MIT",
+      "keywords": ["non-duality", "dialectic", "philosophy", "decision-making", "japanese", "buddhism", "polarity"],
+      "category": "thinking-tools"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "not-two",
+  "description": "Names the 不二 (non-duality) underlying two opposing concepts. Buddhist non-dual / Laozi taiji / Bohr complementarity lineage — opposite of Hegelian dialectic. Auto-fires on contradictions via UserPromptSubmit hook; classifies subjective conflicts (→ call non-dual) vs objective comparisons (→ fact-check with WebSearch).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hirokazu Seto"
+  },
+  "homepage": "https://github.com/zunoworks/not-two",
+  "repository": "https://github.com/zunoworks/not-two",
+  "license": "MIT",
+  "keywords": ["non-duality", "dialectic", "philosophy", "decision-making", "japanese", "buddhism"],
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${CLAUDE_PLUGIN_ROOT}/hooks/not_two_detector.py",
+            "timeout": 5000
+          }
+        ]
+      }
+    ]
+  }
+}

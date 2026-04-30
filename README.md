@@ -124,7 +124,20 @@ Claude が応答中に「3案出して選ばせる」「Aかも、でもBも」�
 
 ## セットアップ
 
-[INSTALL.md](./INSTALL.md) を参照。
+### マーケットプレイス経由(推奨)
+
+Claude Code 内で:
+
+```
+/plugin marketplace add github:zunoworks/not-two
+/plugin install not-two@not-two
+```
+
+これだけで `SKILL.md`(自動発動条件入り)と hook(UserPromptSubmit で対立検出)が両方有効になる。
+
+### 手動インストール
+
+skill だけ手動で入れたい、hook は自分で管理したい場合は [INSTALL.md](./INSTALL.md) を参照。
 
 ## ライセンス
 
